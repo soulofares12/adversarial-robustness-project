@@ -1,0 +1,2 @@
+Baseline Accuracy: 65.97%
+FGSM Accuracy: 0.28%
