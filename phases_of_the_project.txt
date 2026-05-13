@@ -1,0 +1,43 @@
+🟩 PHASE 1 — Setup & Dataset
+Select dataset (CIFAR-10)
+Load dataset using PyTorch
+Apply preprocessing (normalization, transforms)
+Split into train/test
+🟩 PHASE 2 — Baseline Model (CORE)
+Design CNN architecture
+Train model on training data
+Use GPU (CUDA) for training
+Evaluate on test data
+Get baseline accuracy (~65–70%)
+🟩 PHASE 3 — Adversarial Attack (CORE)
+Understand gradient-based attacks
+Implement FGSM
+Generate adversarial images
+Test model on attacked images
+Observe accuracy drop (→ 0.28%)
+🟨 PHASE 4 — Stronger Attack (OPTIONAL / BONUS)
+Implement PGD (iterative FGSM)
+Run on small dataset
+Compare with FGSM
+🟨 PHASE 5 — Defense Mechanism (IMPORTANT)
+Understand adversarial training
+Retrain model using adversarial + clean data
+Evaluate model again
+Check improvement in accuracy
+🟨 PHASE 6 — Analysis & Comparison
+Compare:
+Clean vs FGSM vs PGD
+Before vs After defense
+Create tables / graphs
+🟨 PHASE 7 — Visualization
+Show:
+Original image
+Adversarial image
+Prediction change
+🟩 PHASE 8 — Documentation / PPT
+Problem statement
+Literature review
+Architecture diagram
+Methodology
+Results
+Future work
